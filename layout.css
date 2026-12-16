@@ -1,0 +1,101 @@
+/* Shared navigation and reading rhythm */
+html{scroll-padding-top:20px}
+.bilingual{display:none!important}
+:lang(zh-Hans){--font-body:Arial,"PingFang SC","Microsoft YaHei",sans-serif;--font-heading:Georgia,"Songti SC","SimSun",serif}
+html:not([lang=en]) main p,html:not([lang=en]) main li{line-height:1.85;letter-spacing:.015em}
+.nav .nav-links{flex-wrap:wrap}
+.nav .nav-links a{padding-inline:clamp(10px,1.25vw,20px)}
+.nav-bar{position:relative;z-index:30}
+.nav a:focus-visible,.menu:focus-visible{outline:2px solid var(--lime);outline-offset:-4px}
+.home-page .news-section h2{margin:0 0 24px}
+.bulletin{display:grid;grid-template-columns:clamp(215px,25vw,310px) minmax(0,1fr);gap:clamp(22px,3vw,46px);padding:28px 0;border-top:1px solid var(--line);align-items:center}
+.bulletin:last-child{border-bottom:1px solid var(--line)}
+.bulletin img{display:block;width:100%;aspect-ratio:1.68;object-fit:cover;border-radius:4px}
+.stamp,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+.stamp{font-size:14px;color:#536663}
+.stamp strong{border-left:4px solid #b2c642;padding-left:10px;color:var(--green)}
+.bulletin h3{font:400 clamp(24px,2.2vw,34px)/1.22 var(--font-heading);margin:12px 0 8px;color:var(--deep);text-wrap:balance}
+.bulletin h3 a{color:inherit;text-decoration:none}
+.bulletin h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.bulletin p{margin:0 0 10px;color:#475e5b}
+.actions a,.rolelink{display:inline-block;font-weight:600;color:var(--green);padding:7px 0;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#92ae91}
+.actions a:hover,.rolelink:hover{text-decoration-color:currentcolor}
+.cards.projects,.cards.resource-cards,.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.projects .card,.resource-cards .card{border-top:3px solid var(--mid)}
+.detail-body #role{table-layout:fixed;min-width:0;width:100%}
+#role th:first-child{width:30%}
+#role :is(th,td){vertical-align:top;overflow-wrap:anywhere;line-height:1.65}
+#role ul,.fit ul{margin:0;padding-inline-start:1.18em}
+#role li+li,.fit li+li{margin-top:7px}
+#apply:target>*{background:#eef4d9}
+.fit section{background:#eff5f1;padding:22px}
+.fit section+section{background:#f6f5ee}
+.fit section h3{margin:0 0 16px}
+.fit section p{margin:16px 0 0}
+@media(max-width:980px){
+.nav-bar .nav{min-height:52px;justify-content:flex-end}
+.nav .menu{display:block;color:white;background:transparent;border:0;padding:6px 14px;font-size:24px}
+.nav .nav-links{display:none;position:absolute;inset:100% -16px auto;width:auto;background:var(--green);max-height:75vh;overflow:auto;box-shadow:0 12px 20px #082f2e22}
+.nav .nav-links.open{display:block}
+.nav .nav-links a{display:block;padding:12px 22px}
+.fit{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+.cards.projects,.cards.resource-cards{grid-template-columns:1fr}
+.bulletin{grid-template-columns:1fr;gap:16px;padding:22px 0}
+.bulletin img{aspect-ratio:2}
+.stamp{gap:6px 14px}
+#role,#role tbody,#role tr,#role th,#role td,#role caption{display:block;width:100%!important;box-sizing:border-box}
+#role thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#role :is(th,td){padding:12px 15px;border:0}
+#role tbody th{background:var(--light);color:var(--deep)}
+#role tr{border:1px solid var(--line);margin-bottom:12px}
+.detail-body,.card,.profile-row>*{min-width:0;overflow-wrap:anywhere}
+}
+
+/* Volume 34 and the news list */
+#news .section-title{margin-bottom:0;border-bottom:1px solid var(--line)}
+#news .bulletin:first-of-type{border-top:0}
+#news .section-title:after{display:none}
+
+
+
+
+
+
+#fit{margin-bottom:40px}
+#fit .fit{grid-template-columns:1fr;gap:14px}
+#fit h3{font:600 18px/1.45 var(--font-body);margin:0 0 14px}
+#role-heading{font:400 clamp(28px,3vw,36px)/1.2 var(--font-heading);margin:0 0 10px}
+#role{margin-top:12px}
+#role th small{display:block;font-weight:400;line-height:1.45}
+#role td p{margin:0 0 8px;color:inherit}
+#role td strong+ul{margin-top:8px}
+.papers>h2,.year h2{font:400 clamp(30px,3vw,40px)/1.2 var(--font-heading);margin:0 0 14px;color:var(--green)}
+.papers>p{color:#425d58;max-width:76ch}
+.years{display:flex;gap:26px;margin:20px 0 28px}
+.years a,.metrics a{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:5px;padding:6px 0}
+.year{display:grid;grid-template-columns:16% minmax(0,1fr);border-top:2px solid var(--green)}
+.year h2{margin:24px 0 0}
+.year article{padding:24px 0;border-bottom:1px solid var(--line)}
+.year article:last-child{border:0}
+.year p{margin:0;line-height:1.8;font-size:17px;max-width:92ch}
+.year p a{color:var(--green);text-decoration:none}
+.year p a:hover{text-decoration:underline;text-underline-offset:4px}
+.metrics{display:flex;align-items:center;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;margin-top:10px;color:#345e54;font-size:14px}
+.year:target h2{border-left:4px solid var(--lime);padding-left:10px;align-self:start}
+html[lang=zh-Hans] body,html[lang=zh-Hant] body{font-family:var(--font-body)}
+@media(max-width:760px){.year{grid-template-columns:1fr}.year h2{margin:18px 0 0}.year article{padding:16px 0}.year p{font-size:16px}.fit section{padding:18px}}
+
+.um-art img,#umagazine .media-meta img{display:block;width:100%;height:auto;aspect-ratio:1332/599;border-radius:4px}
+#umagazine .media-meta img{margin-top:18px}
+.um-art:hover img,#umagazine a:hover img{outline:2px solid var(--green);outline-offset:3px}
+
+.profile-row .profile-photo:has(img[src="tianyi-wang.webp"]){overflow:hidden;aspect-ratio:4/5}
+.profile-row .profile-photo img[src="tianyi-wang.webp"]{height:100%;width:100%;object-fit:cover;transform:scale(1.75);transform-origin:50% 55%}
+.home-page .identity{position:relative;z-index:40}
+.home-page .language-tools button{pointer-events:auto;min-height:36px}
+.home-page .hero-slide[hidden]{display:none!important}
+.papers>p{margin-bottom:32px}
+
+.profile-row.compact{display:block;padding:16px 0;border-bottom:1px solid var(--line)}.profile-row.compact .profile-role{margin:3px 0 0}
